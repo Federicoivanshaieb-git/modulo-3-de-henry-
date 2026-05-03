@@ -1,0 +1,72 @@
+.formContainer {
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.formContainer h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.formContainer hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin-bottom: 1.5rem;
+}
+
+.formContainer div {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.formContainer label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.formContainer input, 
+.formContainer select {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.formContainer select {
+    margin-bottom: 0.5rem;
+}
+
+.formContainer button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formContainer button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.formContainer button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.formContainer span {
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}

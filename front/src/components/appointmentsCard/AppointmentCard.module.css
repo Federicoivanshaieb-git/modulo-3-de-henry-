@@ -1,0 +1,29 @@
+.container {
+    background-color: lightcyan;
+    color: darkslategray;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    margin: 20px;
+    span{
+        flex: 0 0 25%;
+    }
+}
+
+.active {
+    color: green;
+}
+
+.active:hover {
+    color: white;
+    background-color: orange;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancelled {
+    color: red;
+}

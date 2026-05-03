@@ -1,0 +1,30 @@
+.home-history {
+    background: linear-gradient(to right, #ffffff, #f0f7ff);
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+    border-left: 6px solid #3182ce; /* El azul que venimos usando */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.history-content h2 {
+    color: #2d3748;
+    margin-top: 0;
+    font-size: 1.6rem;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.history-text p {
+    color: #4a5568;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    text-align: justify;
+}
+
+.history-text em {
+    color: #3182ce;
+    font-weight: 600;
+}

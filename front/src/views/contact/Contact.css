@@ -1,0 +1,56 @@
+/* Estilos para About */
+.about-container, .contact-container {
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin: 20px auto;
+    max-width: 600px;
+    font-family: sans-serif;
+}
+
+.about-title, .contact-title {
+    color: #2d3748;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #4a5568;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.skills-tag {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.skills-tag span {
+    background: #edf2f7;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: #2b6cb0;
+    font-weight: 600;
+}
+
+/* Estilos para Contact */
+.contact-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-item {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.contact-icon { font-size: 2rem; }
+.contact-label { margin: 10px 0 5px; color: #718096; }
+.contact-data { color: #3182ce; font-weight: bold; font-size: 0.9rem; }
